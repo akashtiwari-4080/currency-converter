@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>💱 Currency Converter</h2>
+
+        <form>
+            
+
+            <div class="amount">
+                <label>Amount</label>
+
+                <input
+                    type="number"
+                    class="amount-input"
+                    min="1"
+                    step="0.01"
+                    value="1">
+            </div>
+
+            <div class="dropdown">
+
+                <div class="from">
+
+                    <label>From</label>
+
+                    <div class="select-container">
+
+                        <img src="https://flagsapi.com/US/flat/64.png">
+
+                        <select name="from"></select>
+
+                    </div>
+
+                </div>
+
+                <div class="swap">
+
+                    <i class="fa-solid fa-right-left"></i>
+
+                </div>
+
+                <div class="to">
+
+                    <label>To</label>
+
+                    <div class="select-container">
+
+                        <img src="https://flagsapi.com/IN/flat/64.png">
+
+                        <select name="to"></select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="msg">
+                1 USD = 86 INR
+            </div>
+
+            <div class="rate">
+                Exchange Rate
+            </div>
+
+           <button id="convert-btn">
+    Convert Currency
+          </button>
+
+        </form>
+        <footer class="footer">
+    <p>
+        Made with ❤️ by <strong>Akash Tiwari</strong>
+    </p>
+</footer>
+
+    </div>
+
+    <script src="codes.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
